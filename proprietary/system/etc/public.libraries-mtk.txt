@@ -24,3 +24,14 @@ libmvpu_pattern_25_pub.mtk.so
 libmvpuop25_mtk_cv.mtk.so
 libmvpuop25_mtk_nn.mtk.so
 libmvpu_config.mtk.so
+libmvpu_engine_30.mtk.so
+libmvpu_pattern_30.mtk.so
+libmvpu_cic_ci_compiler_30.mtk.so
+libmvpu_runtime_30.mtk.so
+libmvpu_clc_30_mvpu_debuginfo.mtk.so
+libmvpu_clc_30_mvpu_elf.mtk.so
+libmvpu_clc_30_mvpu_utility.mtk.so
+libneuronservice_adapter.mtk.so
+libneuron_sys_util.mtk.so
+libmvpuop30_mtk_nn.mtk.so
+libneuronusdk_adapter.9.mtk.so
