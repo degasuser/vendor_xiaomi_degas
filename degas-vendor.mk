@@ -1499,7 +1499,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_fdWarpConvert.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_fdWarpConvert.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_fdsan.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_fdsan.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_fdsan_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_fdsan_wrapper.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_grallocutils_aidlv1helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_grallocutils_aidlv1helper.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_hal_custom_state.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_custom_state.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_hal_custom_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_hal_custom_utils.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmtkcam_perfctrl_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_perfctrl_wrapper.so \
@@ -1989,7 +1988,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.audio@8.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio@8.1.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.camera.aovservice-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.camera.aovservice-V3-ndk.so \
@@ -2138,4 +2136,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-service.mediatek \
     vendor.xiaomi.hardware.secure_element-service \
     libmicamera_aidl_utils \
-    libaimemc
+    libaimemc \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk \
+    libmtkcam_grallocutils_aidlv1helper

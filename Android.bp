@@ -555,7 +555,6 @@ cc_prebuilt_library_shared {
 			srcs: ["proprietary/vendor/lib64/hw/mt6897/android.hardware.graphics.allocator-V2-mediatek.so"],
 			shared_libs: [
 				"android.hardware.graphics.allocator-V2-ndk",
-				"android.hardware.graphics.allocator-V1-ndk",
 				"android.hardware.graphics.common-V4-ndk",
 				"android.hardware.graphics.common@1.2",
 				"android.hardware.graphics.mapper@4.0",
@@ -872,7 +871,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/hw/audio.primary.mediatek.so"],
 			shared_libs: [
-				"android.hardware.audio.common-V1-ndk",
 				"android.hardware.audio.common-util",
 				"android.hardware.audio.common@5.0",
 				"android.hardware.audio.common@7.0",
@@ -1054,6 +1052,58 @@ cc_prebuilt_library_shared {
 				"libcutils",
 				"liblog",
 				"libutils",
+				"libc++",
+				"libc",
+				"libm",
+				"libdl",
+			],
+		},
+	},
+	compile_multilib: "64",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+	owner: "xiaomi",
+	strip: {
+		none: true,
+	},
+	check_elf_files: false,
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so"],
+			shared_libs: [
+				"android.hardware.audio.common-V1-ndk",
+				"android.hardware.common-V2-ndk",
+				"android.hardware.common.fmq-V1-ndk",
+				"libbinder_ndk",
+				"libc++",
+				"libc",
+				"libm",
+				"libdl",
+			],
+		},
+	},
+	compile_multilib: "64",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmtkcam_grallocutils_aidlv1helper",
+	owner: "xiaomi",
+	strip: {
+		none: true,
+	},
+	check_elf_files: false,
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmtkcam_grallocutils_aidlv1helper.so"],
+			shared_libs: [
+				"android.hardware.graphics.allocator-V1-ndk",
+				"libbinder_ndk",
 				"libc++",
 				"libc",
 				"libm",
