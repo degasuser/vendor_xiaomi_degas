@@ -844,4 +844,11 @@ ALL_DEFAULT_INSTALLED_MODULES += $(TARGET_OUT_VENDOR)/lib64/mtk000_mipi_raw_IdxM
 $(call symlink-file,,/vendor/lib64/mt6897/mtk000_mipi_raw_tuning.so,$(TARGET_OUT_VENDOR)/lib64/mtk000_mipi_raw_tuning.so)
 ALL_DEFAULT_INSTALLED_MODULES += $(TARGET_OUT_VENDOR)/lib64/mtk000_mipi_raw_tuning.so
 
+$(call symlink-file,,/vendor/lib64/libjpegdecoder-v34.so,$(TARGET_OUT_VENDOR)/lib64/libjpegdecoder.so)
+ALL_DEFAULT_INSTALLED_MODULES += $(TARGET_OUT_VENDOR)/lib64/libjpegdecoder.so
+$(call symlink-file,,/vendor/lib64/libjpegencoder-v34.so,$(TARGET_OUT_VENDOR)/lib64/libjpegencoder.so)
+ALL_DEFAULT_INSTALLED_MODULES += $(TARGET_OUT_VENDOR)/lib64/libjpegencoder.so
+$(call symlink-file,,/vendor/lib64/libultrahdr-v34.so,$(TARGET_OUT_VENDOR)/lib64/libultrahdr.so)
+ALL_DEFAULT_INSTALLED_MODULES += $(TARGET_OUT_VENDOR)/lib64/libultrahdr.so
+
 endif

@@ -35,7 +35,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6897/ISP_param.db:$(TARGET_COPY_OUT_ODM)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6897/ISP_param.db \
     vendor/xiaomi/degas/proprietary/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/mt6897/ISP_info.db:$(TARGET_COPY_OUT_ODM)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/mt6897/ISP_info.db \
     vendor/xiaomi/degas/proprietary/odm/bin/hw/vendor.xiaomi.hw.touchfeature-service:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.xiaomi.hw.touchfeature-service \
-    vendor/xiaomi/degas/proprietary/odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl:$(TARGET_COPY_OUT_ODM)/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl \
     vendor/xiaomi/degas/proprietary/odm/bin/mlipayd_mitee:$(TARGET_COPY_OUT_ODM)/bin/mlipayd_mitee \
     vendor/xiaomi/degas/proprietary/odm/bin/mtd_mitee:$(TARGET_COPY_OUT_ODM)/bin/mtd_mitee \
     vendor/xiaomi/degas/proprietary/odm/etc/camera/102_SummerDay.png:$(TARGET_COPY_OUT_ODM)/etc/camera/102_SummerDay.png \
@@ -728,7 +727,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/odm/lib64/libmlipay_mitee.so:$(TARGET_COPY_OUT_ODM)/lib64/libmlipay_mitee.so \
     vendor/xiaomi/degas/proprietary/odm/lib64/libmorpho_Depurple.so:$(TARGET_COPY_OUT_ODM)/lib64/libmorpho_Depurple.so \
     vendor/xiaomi/degas/proprietary/odm/lib64/libmpbase.so:$(TARGET_COPY_OUT_ODM)/lib64/libmpbase.so \
-    vendor/xiaomi/degas/proprietary/odm/lib64/libmt_mitee.so:$(TARGET_COPY_OUT_ODM)/lib64/libmt_mitee.so \
     vendor/xiaomi/degas/proprietary/odm/lib64/libomp.so:$(TARGET_COPY_OUT_ODM)/lib64/libomp.so \
     vendor/xiaomi/degas/proprietary/odm/lib64/libpaperMode.so:$(TARGET_COPY_OUT_ODM)/lib64/libpaperMode.so \
     vendor/xiaomi/degas/proprietary/odm/lib64/libportrait_repair_apu.so:$(TARGET_COPY_OUT_ODM)/lib64/libportrait_repair_apu.so \
@@ -833,26 +831,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/bin/displayfeature:$(TARGET_COPY_OUT_VENDOR)/bin/displayfeature \
     vendor/xiaomi/degas/proprietary/vendor/bin/fuelgauged:$(TARGET_COPY_OUT_VENDOR)/bin/fuelgauged \
     vendor/xiaomi/degas/proprietary/vendor/bin/fuelgauged_nvram:$(TARGET_COPY_OUT_VENDOR)/bin/fuelgauged_nvram \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.gatekeeper-service.mitee:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.gatekeeper-service.mitee \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.gnss-service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.gnss-service.mediatek \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.graphics.composer@3.2-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@3.2-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.identity-service.mitee@5.0:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.identity-service.mitee@5.0 \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.c2@1.2-mediatek-64b \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks-shim-service-mtk \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.secure_element@1.2-service-mediatek \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/android.hardware.security.keymint@3.0-service.mitee:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.security.keymint@3.0-service.mitee \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/mfp-daemon:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mfp-daemon \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/mt6897/android.hardware.graphics.allocator-V2-service-mediatek.mt6897:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mt6897/android.hardware.graphics.allocator-V2-service-mediatek.mt6897 \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/mt6897/camerahalserver:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mt6897/camerahalserver \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/mtkfusionrild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/mtkfusionrild \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.mediatek.hardware.mmagent-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.mmagent-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.mediatek.hardware.mmlpq@V1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.mmlpq@V1-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.mediatek.hardware.nvram-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.nvram-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.pq_aidl-service \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.xiaomi.hardware.displayfeature_aidl-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.xiaomi.hardware.displayfeature_aidl-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.xiaomi.hardware.misys.common.service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.xiaomi.hardware.misys.common.service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.xiaomi.hardware.misys.core.service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.xiaomi.hardware.misys.core.service \
-    vendor/xiaomi/degas/proprietary/vendor/bin/hw/vendor.xiaomi.hardware.secure_element-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.xiaomi.hardware.secure_element-service \
     vendor/xiaomi/degas/proprietary/vendor/bin/hw/vtservice_aidl:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vtservice_aidl \
     vendor/xiaomi/degas/proprietary/vendor/bin/init.insmod.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.insmod.sh \
     vendor/xiaomi/degas/proprietary/vendor/bin/mi_thermald:$(TARGET_COPY_OUT_VENDOR)/bin/mi_thermald \
@@ -1110,7 +1099,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/etc/init.insmod.mt6897.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6897.cfg \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.mitee.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
-    vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V1-service-mediatek.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/android.hardware.identity@5.0-service.mitee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.identity@5.0-service.mitee.rc \
@@ -1300,7 +1288,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/xiaomi/degas/proprietary/vendor/lib64/APUWareApusysAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareApusysAidlServer.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/APUWareUtilsAidlServer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/APUWareUtilsAidlServer.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/android.hardware.security.keymint-V3-ndk-v34.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V3-ndk-v34.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/camera/libzslselectorpool.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/libzslselectorpool.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/com.fingerprints.extension3-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.fingerprints.extension3-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/egl/libGLES_meow.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libGLES_meow.so \
@@ -1313,11 +1300,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.gnss-impl-mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/android.hardware.soundtrigger3-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.soundtrigger3-impl.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/hw/audio.primary.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/audio.primary.mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/consumerir.common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/consumerir.common.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/gps.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gps.default.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/hw/hwcomposer.mtk_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/hwcomposer.mtk_common.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/hw/mt6897/android.hardware.graphics.allocator-V2-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6897/android.hardware.graphics.allocator-V2-mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/mt6897/android.hardware.graphics.mapper@4.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6897/android.hardware.graphics.mapper@4.0-impl-mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/mt6897/mapper.mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6897/mapper.mediatek.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/hw/mt6897/vendor.mediatek.hardware.pq_aidl-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mt6897/vendor.mediatek.hardware.pq_aidl-impl.so \
@@ -1362,7 +1346,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libadpcmdec_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libadpcmdec_mtk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libaibld.nn6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaibld.nn6.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/libaimemc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaimemc.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libaispq.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaispq.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libalgobaseutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalgobaseutils.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libalsautils-v34.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautils-v34.so \
@@ -1493,7 +1476,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamera_adapter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamera_adapter.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamera_aidl_device.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamera_aidl_device.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamera_aidl_provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamera_aidl_provider.so \
-    vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamera_aidl_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamera_aidl_utils.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamera_hal_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamera_hal_core.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmicamjson.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmicamjson.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/libmigpese@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmigpese@2.0.so \
@@ -2005,6 +1987,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.apusys-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.apusys-V3-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so \
+    vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.audio@8.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.audio@8.1.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so \
     vendor/xiaomi/degas/proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so \
@@ -2138,4 +2121,21 @@ PRODUCT_PACKAGES += \
     manifest_vendor.xiaomi.hardware.aidl.mtdservice.xml \
     manifest_vendor.xiaomi.hardware.mlipay.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
-    vendor.xiaomi.sensor.citsensorservice.aidl.xml
+    vendor.xiaomi.sensor.citsensorservice.aidl.xml \
+    android.hardware.graphics.composer@3.2-service \
+    hwcomposer.mtk_common \
+    vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
+    vendor.xiaomi.hardware.displayfeature_aidl-service \
+    android.hardware.graphics.allocator-V2-mediatek \
+    android.hardware.security.keymint@3.0-service.mitee \
+    android.hardware.gatekeeper-service.mitee \
+    libmt_mitee \
+    vendor.xiaomi.sensor.citsensorservice.aidl \
+    mfp-daemon \
+    mtkfusionrild \
+    android.hardware.media.c2@1.2-mediatek-64b \
+    audio.primary.mediatek \
+    android.hardware.gnss-service.mediatek \
+    vendor.xiaomi.hardware.secure_element-service \
+    libmicamera_aidl_utils \
+    libaimemc
